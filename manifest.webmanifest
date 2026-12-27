@@ -1,0 +1,25 @@
+{
+ "name": "আন্তঃনগর",
+ "short_name": "আন্তঃনগর",
+ "description": "আরিফ খন্দকারের সব বই এক জায়গায়",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color":"#f1e6cf",
+ "theme_color":"#111111",
+ "lang": "bn",
+ "icons": [
+  {
+   "src": "/logo-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/logo-icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
