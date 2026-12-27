@@ -68,7 +68,7 @@ function shareRow(b){var u="https://antahnagar.com/b/"+b.slug+"/",t=b.title+" �
  return '<div class="shr"><span>বন্ধুকে জানান</span><a href="https://wa.me/?text='+encodeURIComponent(t+"\n"+u)+'" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u)+'" target="_blank" rel="noopener">Facebook</a><button type="button" data-copy="'+u+'">লিংক কপি</button></div>'}
 function track(){
  var q=ls.get("nd_last","");
- app.innerHTML='<div class="wrap"><section class="sec"><h2>অর্ডার ট্র্যাক</h2><label>অর্ডার নম্বর</label><input class="f" id="tn" value="'+q+'" placeholder="যেমন ND-261226-AB12"><button class="btn navy block" style="margin-top:10px" id="tgo">দেখুন</button><div id="tres" class="trk" style="margin-top:14px"></div></section></div>';
+ app.innerHTML='<div class="wrap"><section class="sec"><h2>অর্ডার ট্র্যাক</h2><label>অর্ডার নম্বর</label><input class="f" id="tn" value="'+q+'" placeholder="যেমন AN-261226-AB12"><button class="btn navy block" style="margin-top:10px" id="tgo">দেখুন</button><div id="tres" class="trk" style="margin-top:14px"></div></section></div>';
  async function go(){var id=$("#tn").value.trim().toUpperCase();if(!id)return;$("#tres").innerHTML='<p class="fine">খোঁজা হচ্ছে…</p>';var o=await getOrder(id);
   $("#tres").innerHTML=o?'<div class="sum"><b>'+o.id+'</b><br>'+o.items.map(function(i){return i.t+' × '+bn(i.q)}).join(", ")+'<br>'+tk(o.total)+'</div>'+["অর্ডার পেয়েছি","প্যাক হচ্ছে","কুরিয়ারে গেছে","পৌঁছে গেছে"].map(function(t,i){return '<div class="stp'+(i<=o.st?' d':'')+'"><i>'+(i<=o.st?'✓':'')+'</i>'+t+'</div>'}).join(""):'<p class="fine">এই নম্বরে কোনো অর্ডার পাওয়া যায়নি।</p>'}
  $("#tgo").onclick=go;if(q)go();nav("track")}
