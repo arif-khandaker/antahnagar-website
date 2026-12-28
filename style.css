@@ -572,3 +572,15 @@ header.hd .brand img.lg{width:150px!important;height:50px!important;border-radiu
 .aqg{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
 .aqg a{padding:7px 15px;border:1px solid #e0a8b3;border-radius:999px;color:#2c2a55;background:#fff;font-weight:700;font-size:14px;text-decoration:none}
 @media(min-width:820px){.aqh{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:56px;align-items:center;max-width:980px;margin:0 auto;padding:54px 28px 24px;text-align:left;background:none}.aqt{padding:0}.aqs{font-size:200px}.aqt h1{font-size:54px}.aqk{max-width:460px}.aqb{padding-top:36px}.aqc p{font-size:18px}}
+
+/* গোলাপি উপরের বার ও ফুটার */
+.ann{background:linear-gradient(90deg,#e0527a,#ec7d9b,#e0527a)!important;color:#fff!important}.ann *{color:#fff!important}
+footer{background:linear-gradient(180deg,#f7dcdf,#f3cfd5)!important;color:#2c2a55!important}
+footer:before{display:block!important;height:6px;background:repeating-linear-gradient(135deg,#e0527a 0 12px,#fbefee 12px 24px,#d9261e 24px 36px,#fbefee 36px 48px)!important}
+footer *{color:#2c2a55}
+footer a{color:#2c2a55!important}footer .fc a:hover{color:#d9261e!important}
+footer .fq{background:#fff!important;border:1px solid #efc4cb!important}
+footer .fq b{color:#2c2a55!important}footer .fq small{color:#7c4a5e!important}
+footer .fq button{background:#d9261e!important;color:#fff!important}
+footer .fb{border-top:1px solid #e8b8c1!important;color:#7c4a5e!important}
+footer h4,footer h3{color:#d9261e!important}
