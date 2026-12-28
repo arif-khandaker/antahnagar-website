@@ -517,3 +517,5 @@ body.adm .ord .st button.on{color:#fff!important;background:#e0527a!important;bo
 /* আন্তঃনগর: সার্চ বোতাম লোগোর লাল, হেডারের লোগো বড় */
 header.hd .search form{border:2px solid #d9261e!important}
 header.hd .search button{background:#d9261e!important;color:#fff!important}
+@media(max-width:700px){header.hd .row{flex-wrap:wrap;row-gap:8px}header.hd .brand{order:1}header.hd .bag{order:2;margin-left:auto}header.hd .search{order:3;flex:1 1 100%}}
+header.hd .brand img.lg{width:150px!important;height:50px!important;border-radius:8px}
