@@ -24,7 +24,7 @@ SHELL='''<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="
 </div></header>
 <main id="app">{noscript}</main>
 <footer><div class="wrap fx">
-<div class="f1"><span class="fl"><img src="/logo-ticket-480.webp" width="240" height="80" alt="আন্তঃনগর" loading="lazy"></span><p>বাংলা বইয়ের ঘাট। আরিফ খন্দকারের সব বই এক জায়গায় — বই বাছুন, এক ক্লিকে অর্ডার করুন, হাতে পেয়ে টাকা দিন।</p></div>
+<div class="f1"><span class="fl"><img src="/logo-ticket-480.webp" width="240" height="80" alt="আন্তঃনগর" loading="lazy"></span><p>আন্তঃনগর: আরিফ খন্দকারের বইয়ের নিজস্ব দোকান। পছন্দের বই বেছে অর্ডার দিন, বই হাতে পেয়ে দাম মেটান।</p></div>
 <div class="fc"><h4>বই</h4><a href="/books/">সব বই</a><a href="/books/#ebooks">ই-বুক</a><a href="/author/">লেখক পরিচিতি</a><a href="/genre/thriller/">থ্রিলার</a><a href="/genre/romantic/">রোমান্টিক</a><a href="/genre/novel/">উপন্যাস</a><a href="/genre/poetry/">কাব্যগ্রন্থ</a></div>
 <div class="fc"><h4>আন্তঃনগর</h4><a href="/#how">কীভাবে অর্ডার করবেন</a><a href="/track/">অর্ডার ট্র্যাক</a><a href="https://arifkhandaker.com/" rel="noopener">লেখকের সাইট</a></div>
 <div class="fc"><h4>যোগাযোগ</h4><a href="tel:+8801823818887">📞 ০১৮২৩৮১৮৮৮৭</a><a href="https://wa.me/8801823818887" rel="noopener">💬 হোয়াটসঅ্যাপ</a><a href="https://antahnagar.com/">🌐 antahnagar.com</a></div>
@@ -34,7 +34,7 @@ SHELL='''<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="
 <div class="inst" id="inst"><img src="/logo-icon-96.webp" width="30" height="30" alt=""><div><b>ইনস্টল করুন</b><small>ফোনের হোম স্ক্রিনে আন্তঃনগর</small></div><button type="button" class="ix" aria-label="বন্ধ করুন">✕</button><span class="tm"></span></div>
 <a class="wafab" id="wafab" href="https://wa.me/8801823818887?text=%E0%A6%A8%E0%A7%80%E0%A6%B2%20%E0%A6%A6%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%20%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%9F%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%AC%E0%A6%B2%E0%A6%9B%E0%A6%BF" target="_blank" rel="noopener" aria-label="WhatsApp-এ কথা বলুন"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7s1.8 2.8 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.4z"/></svg></a>
 <div class="ov" id="ov"></div><div class="sheet" id="sheet"></div><div class="rd" id="rd"></div><div class="toast" id="toast"></div>
-<link rel="stylesheet" href="/style.css?v=33"><script src="/config.js?v=12"></script><script src="/app.js?v=32"></script></body></html>'''
+<link rel="stylesheet" href="/style.css?v=34"><script src="/config.js?v=12"></script><script src="/app.js?v=33"></script></body></html>'''
 def write(path,**k):
     d=os.path.join(ROOT,path.strip('/'));os.makedirs(d,exist_ok=True)
     k.setdefault('slug','');k.setdefault('ld','');k.setdefault('noscript','');k.setdefault('ogt','website');k.setdefault('img','/logo-wide.png')
@@ -42,10 +42,10 @@ def write(path,**k):
     k['path']=path if path.endswith('/') else path+'/'
     out=SHELL.format(**k)
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(out)
-home_desc='আরিফ খন্দকারের সব বই লেখকের অটোগ্রাফ ও নিজ হাতে লেখা চিঠিসহ। এক ক্লিকে অর্ডার, হাতে পেয়ে টাকা দিন।'
+home_desc='আন্তঃনগরে আরিফ খন্দকারের ৪৮টি বই, প্রতিটির সঙ্গে লেখকের অটোগ্রাফ আর হাতে লেখা চিঠি। বই হাতে পেয়ে দাম দিন।'
 write('/',title='আন্তঃনগর — আরিফ খন্দকারের বই, লেখকের অটোগ্রাফসহ',desc=home_desc,page='home',ogt='website',
       noscript='<div class="wrap"><h1>আন্তঃনগর</h1><p>'+e(home_desc)+'</p><p><a href="/books/">সব বই দেখুন</a></p></div>')
-write('/books/',title='সব বই — আরিফ খন্দকার | আন্তঃনগর',desc='আরিফ খন্দকারের '+bn(len(BOOKS))+'টি বই: থ্রিলার, উপন্যাস, কবিতা। নতুন বই আগে।',page='books',
+write('/books/',title='সব বই — আরিফ খন্দকার | আন্তঃনগর',desc='আন্তঃনগরের বইয়ের তাক: আরিফ খন্দকারের '+bn(len(BOOKS))+'টি বই, থ্রিলার থেকে কবিতা। সবচেয়ে নতুন বই সবার আগে।',page='books',
       noscript='<div class="wrap"><h1>আরিফ খন্দকারের বই</h1><ul>'+''.join('<li><a href="/b/%s/">%s</a></li>'%(b['slug'],e(b['title'])) for b in BOOKS)+'</ul></div>')
 AUTHOR_BODY='''<article class="ap"><section class="ah sea"><div class="ph"><img src="/author.jpg" alt="লেখক আরিফ খন্দকার" width="900" height="1203"></div>
 <div class="ai"><small>লেখক · গল্পকার</small><h1>আরিফ খন্দকার</h1><p class="tg">“মানুষ আসলে গল্পেরই সন্তান।”</p>
@@ -76,7 +76,7 @@ for b in BOOKS:
           ld='\n<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False)+'</script>',
           noscript='<div class="wrap"><h1>%s</h1><p>লেখক: আরিফ খন্দকার · %s</p><p>%s</p>%s</div>'%(e(b['title']),e(b['genre']),e(b['hook'])+''.join('</p><p>'+e(x) for x in b.get('desc',[])),('<p>দাম: %s টাকা</p>'%bn(b['price'])) if b['price'] else '<p>স্টক শেষ</p>'))
 
-GENRES=[('thriller', 'থ্রিলার উপন্যাস', 'থ্রিলার', 'রহস্য, অপরাধ আর টানটান উত্তেজনার গল্প। আরিফ খন্দকারের থ্রিলার উপন্যাস, হরর থ্রিলার, ঐতিহাসিক ও সাইকোলজিক্যাল থ্রিলার এক জায়গায়। প্রতিটা বই লেখকের অটোগ্রাফ ও নিজ হাতে লেখা চিঠিসহ।'), ('romantic', 'রোমান্টিক উপন্যাস', 'রোমান্টিক উপন্যাস', 'ভালোবাসা, অপেক্ষা আর বিরহের গল্প। আরিফ খন্দকারের রোমান্টিক উপন্যাসগুলো এক জায়গায়, লেখকের অটোগ্রাফসহ।'), ('novel', 'উপন্যাস', 'উপন্যাস', 'গ্রাম আর শহরের মানুষের সুখ-দুঃখ, সংগ্রাম আর স্বপ্নের উপন্যাস। আরিফ খন্দকারের সাহিত্যধর্মী উপন্যাস এক জায়গায়।'), ('poetry', 'কাব্যগ্রন্থ', 'কাব্যগ্রন্থ', 'প্রেম, মেঘ আর বিষণ্ণ বিকেলের কবিতা। আরিফ খন্দকারের কাব্যগ্রন্থ লেখকের অটোগ্রাফসহ।')]
+GENRES=[('thriller', 'থ্রিলার উপন্যাস', 'থ্রিলার', 'গা-ছমছমে রাত, ধাঁধা আর অপরাধের গল্প। আরিফ খন্দকারের থ্রিলার, হরর ও ঐতিহাসিক রহস্যের বইগুলো এখানে, প্রতিটি লেখকের অটোগ্রাফ ও হাতে লেখা চিঠিসহ।'), ('romantic', 'রোমান্টিক উপন্যাস', 'রোমান্টিক উপন্যাস', 'অপেক্ষা, ভালোবাসা আর না-বলা কথার উপন্যাস। আরিফ খন্দকারের প্রেমের বইগুলো লেখকের অটোগ্রাফসহ একখানে।'), ('novel', 'উপন্যাস', 'উপন্যাস', 'মানুষের ঘর, সংসার আর টিকে থাকার লড়াইয়ের উপন্যাস। আরিফ খন্দকারের গল্পের বইগুলো একসঙ্গে।'), ('poetry', 'কাব্যগ্রন্থ', 'কাব্যগ্রন্থ', 'ছোট ছোট পঙ্‌ক্তিতে মেঘ, প্রেম আর একা বিকেল। আরিফ খন্দকারের কাব্যগ্রন্থ লেখকের অটোগ্রাফসহ।')]
 GFN={'thriller':lambda g:'থ্রিলার' in g,'romantic':lambda g:g.startswith('রোমান্টিক'),'novel':lambda g:g=='উপন্যাস','poetry':lambda g:g=='কাব্যগ্রন্থ'}
 for s,n,l,d in GENRES:
     bs=[b for b in BOOKS if GFN[s](b['genre'])]
