@@ -524,3 +524,18 @@ header.hd .brand img.lg{width:150px!important;height:50px!important;border-radiu
 @media(max-width:700px){header.hd.cmp .brand{display:none}header.hd.cmp .search{order:1;flex:1 1 0}header.hd.cmp .bag{order:2;margin-left:0}header.hd.cmp .row{flex-wrap:nowrap;padding:7px 14px}}
 .svd{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #efd7d6;border-radius:14px;padding:12px 14px;margin:6px 0 4px}.svd>span{font-size:20px}.svd div{flex:1;font-size:14.5px;line-height:1.5;color:#2c2a55}.svd small{display:block;color:#7c7a9e;font-size:13px}.svd a{color:#d9261e;font-weight:700;font-size:13.5px;white-space:nowrap}
 .hlp h2{font:700 20px T,S;color:#2c2a55;margin:26px 0 8px}.hlp p,.hlp li{font-size:15.5px;line-height:1.75;color:#2c2a55}.hlp ol,.hlp ul{padding-left:20px;margin:6px 0}.hlp .box{background:#fff;border:1px solid #efd7d6;border-radius:14px;padding:4px 16px 12px;margin:12px 0}.hlp a{color:#d9261e;font-weight:600}
+
+/* ই-বুক অংশ: নীলের বদলে হালকা গোলাপি */
+.ebs{background:#f7dcdf!important;border:1px solid #efc4cb!important;color:#2c2a55!important}
+.ebs:before{opacity:.05!important}
+.ebi{background:#e0527a!important;color:#fff!important}
+.ebh h2{color:#2c2a55!important}.ebh h2 small{color:#e0527a!important}
+.ebh p{color:#4a4870!important}.ebh p b{color:#d9261e!important}
+.ebc{background:#fff!important;border:1px solid #efd7d6!important;color:#2c2a55!important}
+.ebc:hover,.ebc:focus-visible{background:#fff6f7!important}
+.ebim img{border:3px solid #fff!important;outline:1px solid #efd7d6!important;box-shadow:0 8px 18px rgba(44,42,85,.22)!important}
+.ebb small{color:#7c7a9e!important}
+.ebp em{color:#e0527a!important}
+.ebp u{color:#7c7a9e!important;border:1px solid #efd7d6!important}
+.ebgo{background:#e0527a!important;color:#fff!important}
+.ebc:hover .ebgo{background:#d9261e!important}
