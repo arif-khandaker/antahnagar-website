@@ -593,3 +593,8 @@ footer .f1 p{color:#111!important;font-weight:500}
 .card.is-out .im img{filter:blur(.9px) grayscale(.3) opacity(.85)!important}
 .card.is-out .im{position:relative;overflow:hidden}
 .card.is-out .im:after{content:"স্টক শেষ";position:absolute;left:0;right:0;bottom:0;padding:7px 0;background:rgba(44,42,85,.78);color:#fff;text-align:center;font:700 14px S;letter-spacing:.3px;border-radius:0 0 14px 14px}
+
+/* বই জংশনের মতো: প্রায় স্পষ্ট প্রচ্ছদ, গাঢ় চওড়া ব্যান্ড */
+.card.is-out .im img{filter:blur(.5px) grayscale(.15) opacity(.9)!important}
+.card.is-out .im:after{padding:10px 0;background:rgba(69,76,91,.94)!important;font:700 16px S;border-radius:0!important}
+.card.is-out .im{border-radius:14px 14px 0 0}
