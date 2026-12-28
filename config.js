@@ -5,9 +5,16 @@
    fbPixel: Meta (ফেসবুক) পিক্সেলের নম্বর (শুধু সংখ্যা, গোপন নয়)। ফাঁকা থাকলে পিক্সেল বন্ধ থাকে।
    whatsapp: Firebase ব্যর্থ হলে অর্ডার এই নম্বরে WhatsApp-এ পাঠানোর বিকল্প। */
 window.ND_CONFIG = {
-  firebase: null,
+  firebase: {
+    apiKey: "AIzaSyAbll7aphIkRbvcisx_zr93YbEnbHet_7M",
+    authDomain: "antahnagar.firebaseapp.com",
+    projectId: "antahnagar",
+    storageBucket: "antahnagar.firebasestorage.app",
+    messagingSenderId: "242130648476",
+    appId: "1:242130648476:web:8e14ba2f450fe8d5a55c59"
+  },
   ntfy: "",
-  form: null,
+  form: { id: "1FAIpQLSfxhTdWQh7iKhB4rws2tac30j08T-_a0AGGDAGb_10Zjskprg", entry: "entry.2114404393" },
   fbPixel: "",
   freeDelivery: 3000, // টাকার অঙ্ক (যেমন 1500): এর ওপরে অর্ডার হলে ডেলিভারি ফ্রি। 0 = বন্ধ
   bkash: "01823818887", // চাইলে আগাম বিকাশ নম্বর (শুধু লেখা দেখায়, কোনো পেমেন্ট নেয় না)। ফাঁকা = বন্ধ
