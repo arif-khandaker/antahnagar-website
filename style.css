@@ -584,3 +584,7 @@ footer .fq b{color:#2c2a55!important}footer .fq small{color:#7c4a5e!important}
 footer .fq button{background:#d9261e!important;color:#fff!important}
 footer .fb{border-top:1px solid #e8b8c1!important;color:#7c4a5e!important}
 footer h4,footer h3{color:#d9261e!important}
+
+/* ফুটারের লেখা কালো; স্টক-শেষ বইয়ের প্রচ্ছদ ঝাপসা */
+footer .f1 p{color:#111!important;font-weight:500}
+.card.is-out .im img{filter:blur(2.5px) grayscale(.55) opacity(.8)!important}
