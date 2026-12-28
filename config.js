@@ -13,7 +13,7 @@ window.ND_CONFIG = {
     messagingSenderId: "242130648476",
     appId: "1:242130648476:web:8e14ba2f450fe8d5a55c59"
   },
-  ntfy: "",
+  ntfy: "antahnagar-orders-e2ea8a3b2c",
   form: { id: "1FAIpQLSfxhTdWQh7iKhB4rws2tac30j08T-_a0AGGDAGb_10Zjskprg", entry: "entry.2114404393" },
   fbPixel: "",
   freeDelivery: 3000, // টাকার অঙ্ক (যেমন 1500): এর ওপরে অর্ডার হলে ডেলিভারি ফ্রি। 0 = বন্ধ
