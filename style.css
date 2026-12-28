@@ -513,3 +513,7 @@ body.adm .live{color:#7de3a8!important}
 body.adm .alert,body.adm .alert *{color:#0b2559!important}
 body.adm .ord .st button{color:#cfd8f0!important}
 body.adm .ord .st button.on{color:#fff!important;background:#e0527a!important;border-color:#e0527a!important}
+
+/* আন্তঃনগর: সার্চ বোতাম লোগোর লাল, হেডারের লোগো বড় */
+header.hd .search form{border:2px solid #d9261e!important}
+header.hd .search button{background:#d9261e!important;color:#fff!important}
