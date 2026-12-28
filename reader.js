@@ -4,7 +4,7 @@
   "use strict";
   var bn = function (n) { return String(n).replace(/\d/g, function (d) { return "০১২৩৪৫৬৭৮৯"[d]; }); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var wm = '<div class="wm" aria-hidden="true"><img src="/wm-logo.png?v=3" alt=""></div>';
+  var wm = '<div class="wm" aria-hidden="true"><img src="/wm-logo.png?v=4" alt=""></div>';
 
   function pageHtml(d, p) {
     var h = "", cls = "nr-pg " + p.k + (d.v2 ? " v2" : "") + (d.v3 ? " v3" : "") + (d.v5 ? " v5" : "") + (d.v2 && p.art && !d.th ? (p.n === 7 ? " t1" : " t2") : "") + (p.cls ? " " + p.cls : ""), art = 'style="background-image:url(' + esc(d.art || d.cover) + ')"';
