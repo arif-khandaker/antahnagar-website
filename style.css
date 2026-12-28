@@ -504,3 +504,12 @@ footer{background:#2c2a55!important}footer:before{display:none!important}footer 
 .btn.gold,.btn.line{border-radius:50px!important}.card .im img,.bk .cv img{border-radius:12px!important}.tag,.stamp{border-radius:50px!important}
 .ann{background:#2c2a55!important}.ann *{color:#fff!important}.hero .cov{border-radius:14px!important}
 .brand .lg{height:36px;width:auto;display:block;border-radius:0}.brand span{display:none}
+
+/* অ্যাডমিন বোর্ড: গোলাপি থিমের জোর-করা রঙে গাঢ় জমিনে লেখা অদৃশ্য হচ্ছিল */
+body.adm{background:#0f1730!important;color:#e9eefc!important}
+body.adm .bar,body.adm .bar .tiro,body.adm .stat div,body.adm .stat b,body.adm .ord,body.adm .ord .h,body.adm .ord .h span,body.adm .ord div{color:#e9eefc!important}
+body.adm .ord small{color:#a9b7de!important}
+body.adm .live{color:#7de3a8!important}
+body.adm .alert,body.adm .alert *{color:#0b2559!important}
+body.adm .ord .st button{color:#cfd8f0!important}
+body.adm .ord .st button.on{color:#fff!important;background:#e0527a!important;border-color:#e0527a!important}
