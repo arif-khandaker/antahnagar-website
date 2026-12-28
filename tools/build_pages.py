@@ -2,7 +2,7 @@
 """books.json থেকে প্রতিটি বইয়ের আলাদা পাতা (/b/<slug>/), /books/, /track/, হোম ও 404 বানায়।
 চালানোর নিয়ম: python3 tools/build_pages.py   (NOINDEX = False করলে গুগলে ঢোকার অনুমতি দেয়)"""
 import json,os,html
-NOINDEX=True  # লঞ্চ হয়ে গেছে: গুগল সূচিতে নেবে। (আবার বন্ধ করতে True)
+NOINDEX=False  # গুগল সূচিতে নেবে (আবার বন্ধ করতে True)
 TODAY='2026-12-27'
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOKS=json.load(open(os.path.join(ROOT,'books.json'),encoding='utf-8'))
