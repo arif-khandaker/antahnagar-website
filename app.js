@@ -104,13 +104,16 @@ function orderSheet(){
  if(!icDone){icDone=true;FBQ("track","InitiateCheckout",{content_ids:CART.map(function(c){return c.s}),content_type:"product",num_items:CART.reduce(function(s,c){return s+c.q},0),value:CART.reduce(function(s,c){return s+by(c.s).price*c.q},0),currency:"BDT"})}
  var me=ls.get("nd_me",{name:"",phone:"",addr:""});me.zone=me.zone||"in";
  var sub=CART.reduce(function(a,c){return a+by(c.s).price*c.q},0);var D=dv(me.zone,sub);
+ var ok=me.name&&/^01\d{9}$/.test(me.phone||"")&&(me.addr||"").length>=8;
  openSheet('<h3>এক ক্লিকে অর্ডার <button class="x" data-close>✕</button></h3>'
  +CART.map(function(c){var b=by(c.s);return '<div class="li"><img src="'+b.cover+'" alt=""><div class="t">'+b.title+'<small>'+pr(b)+'</small></div><div class="qty"><button data-q="'+c.s+'" data-d="-1">−</button><b>'+bn(c.q)+'</b><button data-q="'+c.s+'" data-d="1">＋</button></div></div>'}).join("")
  +upsell()
+ +(ok?'<div class="svd" id="svd"><span>📍</span><div><b>'+esc(me.name)+'</b> · '+esc(me.phone)+'<small>'+esc(me.addr)+'</small></div><a href="#" onclick="document.getElementById(\'flds\').style.display=\'\';document.getElementById(\'svd\').style.display=\'none\';return false">বদলান</a></div>':'')
+ +'<div id="flds"'+(ok?' style="display:none"':'')+'>'
  +'<label for="on">আপনার নাম</label><input class="f" id="on" name="name" autocomplete="name" enterkeyhint="next" value="'+esc(me.name)+'" placeholder="পাঠকের নাম">'
  +'<label for="op">মোবাইল নম্বর</label><input class="f" id="op" name="tel" type="tel" autocomplete="tel" inputmode="tel" enterkeyhint="next" value="'+esc(me.phone)+'" placeholder="০১৭XXXXXXXX">'
  +'<label for="oa">পুরো ঠিকানা</label><textarea class="f" id="oa" name="address" autocomplete="street-address" rows="2" placeholder="বাসা, রোড, এলাকা, জেলা">'+esc(me.addr)+'</textarea>'
- +'<label>কোথায় ডেলিভারি</label><div class="pay zone"><div data-zone="in" class="'+(me.zone==="in"?"on":"")+'"><b>ঢাকার ভেতরে</b><small>ডেলিভারি '+tk(DELIV_IN)+'</small></div><div data-zone="out" class="'+(me.zone==="out"?"on":"")+'"><b>ঢাকার বাইরে</b><small>ডেলিভারি '+tk(DELIV_OUT)+'</small></div></div>'
+ +'</div><label>কোথায় ডেলিভারি</label><div class="pay zone"><div data-zone="in" class="'+(me.zone==="in"?"on":"")+'"><b>ঢাকার ভেতরে</b><small>ডেলিভারি '+tk(DELIV_IN)+'</small></div><div data-zone="out" class="'+(me.zone==="out"?"on":"")+'"><b>ঢাকার বাইরে</b><small>ডেলিভারি '+tk(DELIV_OUT)+'</small></div></div>'
  +freeHint(sub)+'<div class="pay"><div><b>✔ ক্যাশ অন ডেলিভারি</b><small>এখন কিছুই দিতে হবে না। বই হাতে পেয়ে বইয়ের দাম ও ডেলিভারি চার্জ একসাথে দিন</small></div></div>'
  +'<div class="sum"><div><span>বইয়ের দাম</span><span>'+tk(sub)+'</span></div><div><span>ডেলিভারি চার্জ (বই হাতে পেয়ে)</span><span>'+(D?tk(D):'<b class="fr">ফ্রি</b>')+'</span></div><div class="tot"><span>সর্বমোট</span><span>'+tk(sub+D)+'</span></div></div>'
  +'<button class="btn gold block" id="place">⚡ অর্ডার নিশ্চিত করুন · '+tk(sub+D)+'</button><p class="fine">আপনার তথ্য ফোনে মনে থাকবে, পরেরবার এক চাপেই অর্ডার।</p>'+(CFG.bkash?'<div class="pay2"><b>চাইলে আগাম পাঠাতে পারেন (ঐচ্ছিক)</b><span>বিকাশ (সেন্ড মানি), নগদ ও রকেট</span><button type="button" class="cp" data-copy="'+esc(CFG.bkash)+'">'+esc(CFG.bkash)+' ⧉ কপি</button><small>না পাঠালেও অর্ডার হবে, বই হাতে পেয়ে দিলেই চলবে।</small></div>':''));
@@ -148,7 +151,8 @@ function fly(btn){try{if(RM||!btn.animate)return;var host=btn.closest(".card")||
  an.onfinish=function(){c.remove();var bg=document.getElementById("bagn");if(bg&&bg.animate)bg.animate([{transform:"scale(1)"},{transform:"scale(1.6)"},{transform:"scale(1)"}],{duration:350});if(tg.animate)tg.animate([{transform:"rotate(0)"},{transform:"rotate(-14deg)"},{transform:"rotate(10deg)"},{transform:"rotate(0)"}],{duration:420})}}catch(e){}}
 var RV=null;function reveal(){if(RM||!("IntersectionObserver" in window))return;if(!RV)RV=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("rv-in");RV.unobserve(e.target)}})},{rootMargin:"0px 0px -6% 0px",threshold:.08});
  Array.prototype.forEach.call(document.querySelectorAll(".card:not(.rv)"),function(el,i){el.classList.add("rv");el.style.transitionDelay=((i%2)*70)+"ms";RV.observe(el)})}
-function route(){var p=window.ND_PAGE||"home";$("#sug").className="sug";$("#rd").className="rd";closeSheet();if(p==="book")detail(window.ND_BOOK);else if(p==="books")shop();else if(p==="genre")genre(window.ND_BOOK);else if(p==="track")track();else if(p==="author")nav("author");else home();setTimeout(reveal,30)}
+(function(){var h=document.querySelector("header.hd"),on=false;if(!h)return;window.addEventListener("scroll",function(){var y=window.scrollY||0;if(!on&&y>160){on=true;h.classList.add("cmp")}else if(on&&y<50){on=false;h.classList.remove("cmp")}},{passive:true})})();
+function route(){var p=window.ND_PAGE||"home";$("#sug").className="sug";$("#rd").className="rd";closeSheet();if(p==="book")detail(window.ND_BOOK);else if(p==="books")shop();else if(p==="genre")genre(window.ND_BOOK);else if(p==="track")track();else if(p==="author")nav("author");else if(p==="help")nav("help");else home();setTimeout(reveal,30)}
 /* ---------- search ---------- */
 var q=$("#q"),sug=$("#sug");
 function suggest(){var v=q.value.trim();if(!v){sug.className="sug";return}
