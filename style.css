@@ -598,3 +598,7 @@ footer .f1 p{color:#111!important;font-weight:500}
 .card.is-out .im img{filter:blur(.5px) grayscale(.15) opacity(.9)!important}
 .card.is-out .im:after{padding:10px 0;background:rgba(69,76,91,.94)!important;font:700 16px S;border-radius:0!important}
 .card.is-out .im{border-radius:14px 14px 0 0}
+
+/* বই জংশনের হুবহু মাপ: grayscale .55 + opacity .8, ব্যান্ড rgba(31,36,48,.82) */
+.card.is-out .im img{filter:grayscale(.55) opacity(.8)!important}
+.card.is-out .im:after{padding:6px 0!important;background:rgba(31,36,48,.82)!important;font:700 13px S!important;letter-spacing:.3px}
