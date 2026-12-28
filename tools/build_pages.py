@@ -26,7 +26,7 @@ SHELL='''<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="
 <footer><div class="wrap fx">
 <div class="f1"><span class="fl"><img src="/logo-ticket-480.webp" width="240" height="80" alt="আন্তঃনগর" loading="lazy"></span><p>আন্তঃনগর: আরিফ খন্দকারের বইয়ের নিজস্ব দোকান। পছন্দের বই বেছে অর্ডার দিন, বই হাতে পেয়ে দাম মেটান।</p></div>
 <div class="fc"><h4>বই</h4><a href="/books/">সব বই</a><a href="/books/#ebooks">ই-বুক</a><a href="/author/">লেখক পরিচিতি</a><a href="/genre/thriller/">থ্রিলার</a><a href="/genre/romantic/">রোমান্টিক</a><a href="/genre/novel/">উপন্যাস</a><a href="/genre/poetry/">কাব্যগ্রন্থ</a></div>
-<div class="fc"><h4>আন্তঃনগর</h4><a href="/#how">কীভাবে অর্ডার করবেন</a><a href="/track/">অর্ডার ট্র্যাক</a><a href="https://arifkhandaker.com/" rel="noopener">লেখকের সাইট</a></div>
+<div class="fc"><h4>আন্তঃনগর</h4><a href="/#how">কীভাবে অর্ডার করবেন</a><a href="/track/">অর্ডার ট্র্যাক</a><a href="/help/">সাহায্য ও প্রশ্নোত্তর</a><a href="https://arifkhandaker.com/" rel="noopener">লেখকের সাইট</a></div>
 <div class="fc"><h4>যোগাযোগ</h4><a href="tel:+8801823818887">📞 ০১৮২৩৮১৮৮৮৭</a><a href="https://wa.me/8801823818887" rel="noopener">💬 হোয়াটসঅ্যাপ</a><a href="https://antahnagar.com/">🌐 antahnagar.com</a></div>
 <div class="fq"><div><b>ফোনে ইনস্টল করুন</b><small>হোম স্ক্রিনে রাখলেই অ্যাপের মতো খুলবে</small><button type="button" id="fi">আমাকে ইনস্টল করুন</button></div></div>
 <div class="fb">© ২০২৬ আন্তঃনগর · লেখক আরিফ খন্দকার · সর্বস্বত্ব সংরক্ষিত</div></div></footer>
@@ -34,7 +34,7 @@ SHELL='''<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="
 <div class="inst" id="inst"><img src="/logo-icon-96.webp" width="30" height="30" alt=""><div><b>ইনস্টল করুন</b><small>ফোনের হোম স্ক্রিনে আন্তঃনগর</small></div><button type="button" class="ix" aria-label="বন্ধ করুন">✕</button><span class="tm"></span></div>
 <a class="wafab" id="wafab" href="https://wa.me/8801823818887?text=%E0%A6%A8%E0%A7%80%E0%A6%B2%20%E0%A6%A6%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%20%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%9F%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%AC%E0%A6%B2%E0%A6%9B%E0%A6%BF" target="_blank" rel="noopener" aria-label="WhatsApp-এ কথা বলুন"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7s1.8 2.8 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.4z"/></svg></a>
 <div class="ov" id="ov"></div><div class="sheet" id="sheet"></div><div class="rd" id="rd"></div><div class="toast" id="toast"></div>
-<link rel="stylesheet" href="/style.css?v=34"><script src="/config.js?v=12"></script><script src="/app.js?v=33"></script></body></html>'''
+<link rel="stylesheet" href="/style.css?v=35"><script src="/config.js?v=12"></script><script src="/app.js?v=34"></script></body></html>'''
 def write(path,**k):
     d=os.path.join(ROOT,path.strip('/'));os.makedirs(d,exist_ok=True)
     k.setdefault('slug','');k.setdefault('ld','');k.setdefault('noscript','');k.setdefault('ogt','website');k.setdefault('img','/logo-wide.png')
@@ -64,6 +64,13 @@ AUTHOR_BODY='''<article class="ap"><section class="ah sea"><div class="ph"><img 
 <div class="cta"><a class="btn" href="/books/">তাঁর বইগুলো দেখুন ›</a></div></section></article>'''
 AUTHOR_LD=json.dumps({"@context":"https://schema.org","@type":"Person","name":"আরিফ খন্দকার","alternateName":"Arif Khandaker","jobTitle":"লেখক","birthPlace":"নরসিংদী, বাংলাদেশ","url":"https://arifkhandaker.com/","image":"https://antahnagar.com/author.jpg"},ensure_ascii=False)
 write('/author/',title='লেখক পরিচিতি — আরিফ খন্দকার | আন্তঃনগর',desc='আরিফ খন্দকার: নরসিংদীর গল্পকার, ৬২টি প্রকাশিত বইয়ের লেখক। গল্প, উপন্যাস, থ্রিলার, সায়েন্স ফিকশন ও কবিতায় মানুষের খোঁজ। তাঁর সব বই আন্তঃনগরে।',page='author',ogt='profile',img='/author.jpg',ld='<script type="application/ld+json">'+AUTHOR_LD+'</script>',noscript=AUTHOR_BODY)
+write('/help/',title='সাহায্য ও প্রশ্নোত্তর | আন্তঃনগর',desc='আন্তঃনগর থেকে বই অর্ডার, দাম দেওয়ার উপায় ও ডেলিভারি চার্জ নিয়ে সাধারণ প্রশ্নের উত্তর।',page='help',noscript='''<div class="wrap hlp"><h1>সাহায্য ও প্রশ্নোত্তর</h1><p>আন্তঃনগর থেকে বই কেনা কীভাবে, ডেলিভারি ও দাম নিয়ে সাধারণ প্রশ্নের উত্তর এখানে।</p>
+<div class="box"><h2>কীভাবে অর্ডার করবেন</h2><ol><li>পছন্দের বইয়ে <b>এক ক্লিকে অর্ডার</b> চাপুন। একাধিক বই নিতে চাইলে <b>＋ ব্যাগে রাখুন</b> চাপুন।</li><li>নাম, মোবাইল নম্বর আর পুরো ঠিকানা দিন। পরেরবার এই তথ্য ফোনে মনে থাকবে।</li><li><b>অর্ডার নিশ্চিত করুন</b> চাপুন। একটা অর্ডার নম্বর পাবেন, ওটা সেভ বা স্ক্রিনশট করে রাখুন।</li></ol></div>
+<div class="box"><h2>দাম কীভাবে দেবেন</h2><p>ক্যাশ অন ডেলিভারি: অর্ডারের সময় কিছুই দিতে হয় না, বই হাতে পেয়ে বইয়ের দাম ও ডেলিভারি চার্জ একসাথে দিন। চাইলে আগাম বিকাশ (সেন্ড মানি), নগদ বা রকেটে ০১৮২৩৮১৮৮৮৭ নম্বরে পাঠাতে পারেন, এটা ঐচ্ছিক।</p></div>
+<div class="box"><h2>ডেলিভারি চার্জ</h2><ul><li>ঢাকার ভেতরে ৪০ টাকা, ঢাকার বাইরে ৭৫ টাকা।</li><li>৩,০০০ টাকা বা তার বেশির বই নিলে ডেলিভারি চার্জ ফ্রি।</li></ul></div>
+<div class="box"><h2>প্রতিটি বইয়ের সঙ্গে কী পাবেন</h2><p>লেখক আরিফ খন্দকারের অটোগ্রাফ আর তাঁর নিজ হাতে লেখা একটি চিঠি।</p></div>
+<div class="box"><h2>অর্ডারের পর কী হয়</h2><p>অর্ডারের পর আমরা ফোন করে নিশ্চিত করি। আপনার অর্ডারের অবস্থা অর্ডার নম্বর দিয়ে <a href="/track/">অর্ডার ট্র্যাক</a> পাতায় দেখা যায়।</p></div>
+<div class="box"><h2>আরও কিছু জানার থাকলে</h2><p>ফোন: <a href="tel:+8801823818887">০১৮২৩৮১৮৮৮৭</a> · <a href="https://wa.me/8801823818887" rel="noopener">হোয়াটসঅ্যাপে লিখুন</a></p></div></div>''')
 write('/track/',title='অর্ডার ট্র্যাক | আন্তঃনগর',desc='অর্ডার নম্বর দিয়ে আপনার বইয়ের অবস্থা দেখুন।',page='track',noidx=True)
 for b in BOOKS:
     d=b['hook']+((' দাম '+bn(b['price'])+' টাকা। লেখকের অটোগ্রাফ ও নিজ হাতে লেখা চিঠিসহ।') if b['price'] else '')
@@ -83,7 +90,7 @@ for s,n,l,d in GENRES:
     write('/genre/%s/'%s,title='%s — আরিফ খন্দকারের %sটি বই | আন্তঃনগর'%(n,bn(len(bs))),desc=d,page='genre',slug=s,
           noscript='<div class="wrap"><h1>%s</h1><p>%s</p><ul>%s</ul></div>'%(e(n),e(d),''.join('<li><a href="/b/%s/">%s</a></li>'%(b['slug'],e(b['title'])) for b in bs)))
 open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>পাতাটি পাওয়া যায়নি | আন্তঃনগর</title><body style="font-family:sans-serif;text-align:center;padding:60px;color:#111111"><h1>পাতাটি পাওয়া যায়নি</h1><p><a href="/">আন্তঃনগরের হোমে ফিরুন</a></p>')
-urls=['/','/books/','/author/']+['/genre/%s/'%g[0] for g in GENRES]+['/b/%s/'%b['slug'] for b in BOOKS]
+urls=['/','/books/','/author/','/help/']+['/genre/%s/'%g[0] for g in GENRES]+['/b/%s/'%b['slug'] for b in BOOKS]
 open(os.path.join(ROOT,'sitemap.xml'),'w',encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>https://antahnagar.com%s</loc><lastmod>%s</lastmod></url>\n'%(u,TODAY) for u in urls)+'</urlset>\n')
 open(os.path.join(ROOT,'robots.txt'),'w',encoding='utf-8').write('User-agent: *\nAllow: /\n\nSitemap: https://antahnagar.com/sitemap.xml\n')
 print('pages:',4+len(BOOKS),'sitemap urls:',len(urls))
