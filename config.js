@@ -15,7 +15,7 @@ window.ND_CONFIG = {
   },
   ntfy: "",
   form: { id: "1FAIpQLSfxhTdWQh7iKhB4rws2tac30j08T-_a0AGGDAGb_10Zjskprg", entry: "entry.2114404393" },
-  fbPixel: "",
+  fbPixel: "1664224401370886",
   freeDelivery: 3000, // টাকার অঙ্ক (যেমন 1500): এর ওপরে অর্ডার হলে ডেলিভারি ফ্রি। 0 = বন্ধ
   bkash: "01823818887", // চাইলে আগাম বিকাশ নম্বর (শুধু লেখা দেখায়, কোনো পেমেন্ট নেয় না)। ফাঁকা = বন্ধ
   whatsapp: "8801823818887"
