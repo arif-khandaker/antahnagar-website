@@ -611,3 +611,9 @@ footer .f1 p{color:#111!important;font-weight:500}
 .fdn{margin:0 0 12px;padding:10px 14px;border:1.5px dashed #e0527a;border-radius:14px;background:#fff6f7;color:#2c2a55;font:700 14.5px/1.5 S}
 .callb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px;padding:11px 14px;border-radius:18px;background:#fff;border:1px solid #efd7d6;color:#2c2a55!important;font:700 16px T,S;text-decoration:none}
 .callb span{font-size:20px}.callb small{flex-basis:100%;font:500 12.5px S;color:#7c7a9e}
+
+/* footer QR */
+footer .fqr{grid-column:1/-1;display:flex;align-items:center;gap:14px;background:#fff!important;border:1px solid #efc4cb;border-radius:14px;padding:12px;max-width:520px}
+footer .fqr img{width:96px;height:96px;border-radius:8px;flex:none;display:block}
+footer .fqr b{display:block;font-size:14.5px;color:#2c2a55!important}
+footer .fqr small{display:block;margin-top:4px;color:#7c4a5e!important;line-height:1.5}
