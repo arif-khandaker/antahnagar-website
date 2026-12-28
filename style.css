@@ -621,9 +621,17 @@ footer .fqr small{display:block;margin-top:4px;color:#7c4a5e!important;line-heig
 /* book page: wide screens (desktop mode) — compact sticky cover + horizontal sample button */
 @media(min-width:820px){
 .bk{align-items:start}
-.bk .cv{position:sticky;top:84px;display:flex!important;flex-direction:column;align-items:center}
+.bk .cv{display:flex!important;flex-direction:column;align-items:center}
 .bk .cv img{order:1}
 .bk .cv .rt{order:2;position:static!important;width:auto!important;padding:10px 20px!important;display:inline-flex!important;flex-direction:row!important;align-items:center;gap:8px;margin-top:16px;background:#2c2a55;border:1.5px solid #e0527a;border-radius:50px;box-shadow:0 8px 18px rgba(44,42,85,.3)}
 .bk .cv .rt b{writing-mode:horizontal-tb!important;transform:none!important;order:-1;font:700 15px S!important;color:#fff!important}
 .bk .cv .rt i{position:static!important;animation:none!important;font-size:18px;color:#f7b6c8!important}
+}
+
+/* book page: left column (wide screens) carries gift + facts */
+.bkl .gl,.bkl .fl{display:none}
+@media(min-width:820px){
+.bkl .gl{display:block;margin:22px 0 12px}
+.bkl .fl{display:grid;margin:14px 0 0}
+.bk .gr,.bk .fr{display:none}
 }
